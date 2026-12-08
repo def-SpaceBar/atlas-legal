@@ -3,13 +3,13 @@
   ATLAS — terms of use.
   Written from what the app does today (2026-10-24, app 1.3.0): two worlds, one active at a time (ADR-018/026), the
   Football world ungated (ADR-004, fourth amendment). Sign-in with Apple (iPhone) or Google is optional and adds Pro and
-  gifts on every phone, never training-data sync (ADR-029, ADR-032 D3). Pro is one auto-renewing subscription, monthly
-  or yearly, through the App Store or Google Play (RevenueCat); the only free trial is the store's 7-day introductory
+  gifts on every phone, never training-data sync (ADR-029, ADR-032 D3). Pro is one auto-renewing subscription, sold
+  yearly, through the App Store or Google Play (RevenueCat); the only free trial is the store's 7-day introductory
   offer (D6). ATLAS codes exist on Android only and need an account; iPhone has App Store offer codes only (D5). On
   Android under 18 the paywall shows no price, only the ATLAS code (src/features/paywall/audience.ts). Public store
   builds are for ages 13 and over (D2, EXPO_PUBLIC_MIN_AGE).
   Apple guideline 3.1.2 requires a working terms link on any auto-renewing subscription. The same URL is
-  LEGAL_URLS.terms (src/features/paywall/constants.ts), linked from the paywall and from Me → About and privacy.
+  LEGAL_URLS.terms (src/features/paywall/constants.ts), linked from the paywall and from Me → About (Gym) and Me → About and privacy (Football).
   NOT reviewed by a lawyer — have one read it before the app goes on sale publicly.
   Published by Bar Revah; contact spacebar.post@gmail.com.
   Governing law is Israel throughout; change it if the entity is registered elsewhere.
@@ -113,7 +113,7 @@
   <ul>
     <li>ATLAS is free to use. In the Gym world, some features are reserved for <strong>ATLAS Pro</strong>, and the Pro
       screen lists them. The Football world is entirely free at this time.</li>
-    <li>Pro is an auto-renewing subscription, monthly or yearly. It is bought through the App Store on iPhone or Google
+    <li>Pro is an auto-renewing subscription, for the period shown on the Pro screen before you buy. It is bought through the App Store on iPhone or Google
       Play on Android, and charged to that store account. The price on the Pro screen is the price you pay, in your
       local currency, including any tax the store collects.</li>
     <li><strong>Free trial.</strong> The only free trial is the store's 7-day introductory offer, when the store finds
@@ -127,7 +127,7 @@
       go to Google Play → Payments and subscriptions → Subscriptions. In ATLAS, Me → Subscription → Manage subscription
       opens the same page. After you cancel, Pro stays until the end of the period you paid for. Deleting the app or
       your account does not cancel a subscription.</li>
-    <li><strong>Restore purchases</strong> (on the Pro screen and in Me → Subscription) brings back a subscription
+    <li><strong>Restore purchases</strong> (on the Pro screen, and in Me → Subscription in ATLAS Gym) brings back a subscription
       bought with the same Apple or Google account, for example on a new phone or after reinstalling ATLAS.</li>
     <li><strong>Refunds.</strong> On the App Store, refunds are Apple's decision under its own policy, and we cannot
       issue them. On Google Play, refunds follow Google Play's policy: you can ask Google Play, or write to us.</li>
@@ -258,7 +258,7 @@
   <ul>
     <li>השימוש ב־ATLAS חינמי. בעולם חדר הכושר יש יכולות ששמורות ל־<strong>ATLAS Pro</strong>, ומסך ה־Pro מפרט אותן.
       עולם הכדורגל כולו חינמי בשלב זה.</li>
-    <li>‏Pro הוא מינוי מתחדש אוטומטית, חודשי או שנתי. הוא נקנה דרך ה־App Store ב־iPhone או דרך Google Play
+    <li>‏Pro הוא מינוי מתחדש אוטומטית, לתקופה שמוצגת במסך ה־Pro לפני הרכישה. הוא נקנה דרך ה־App Store ב־iPhone או דרך Google Play
       ב־Android, ומחויב בחשבון החנות. המחיר שמוצג במסך ה־Pro הוא המחיר לתשלום, במטבע המקומי, כולל מס שהחנות
       גובה.</li>
     <li><strong>ניסיון חינם.</strong> הניסיון החינמי היחיד הוא הצעת ההיכרות של החנות, 7 ימים, כשהחנות קובעת שיש
@@ -269,9 +269,9 @@
       סוף התקופה הנוכחית, וב־Google Play לפני סופה. אם המחיר משתנה, החנות מודיעה על כך מראש, ובמקרים שהכללים שלה
       דורשים, מבקשת הסכמה.</li>
     <li><strong>ניהול וביטול.</strong> ב־iPhone: הגדרות ← השם בראש המסך ← מינויים. ב־Android: באפליקציית Google Play ←
-      תשלומים ומינויים ← מינויים. ב־ATLAS, אני ← מנוי ← ניהול המנוי פותח את אותו עמוד. אחרי ביטול, ה־Pro נשאר עד סוף התקופה
+      תשלומים ומינויים ← מינויים. ב־ATLAS, אני ← מינוי ← ניהול המינוי פותח את אותו עמוד. אחרי ביטול, ה־Pro נשאר עד סוף התקופה
       ששולמה. מחיקת האפליקציה או החשבון לא מבטלת מינוי.</li>
-    <li><strong>שחזור רכישות</strong> (במסך ה־Pro ובלשונית אני ← מנוי) מחזיר מינוי שנקנה באותו חשבון Apple או Google,
+    <li><strong>שחזור רכישות</strong> (במסך ה־Pro, ובלשונית אני ← מינוי ב־ATLAS Gym) מחזיר מינוי שנקנה באותו חשבון Apple או Google,
       למשל בטלפון חדש או אחרי התקנה מחדש של ATLAS.</li>
     <li><strong>החזרים.</strong> ב־App Store ההחלטה על החזר היא של Apple, לפי המדיניות שלה, ואין לנו אפשרות לבצע
       אותו. ב־Google Play ההחזרים כפופים למדיניות של Google Play: אפשר לבקש מ־Google Play, או לכתוב אלינו.</li>
